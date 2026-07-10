@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Todo</title>
+</head>
+<body>
+    <p>Todo List</p>
+    <input placeholder="Todo name" class="js-input" />
+    <button class="js-btn" 
+     onclick="addTodo()"
+    >Add</button>
+
+    <script>
+        const todoArray = [];
+        function addTodo(){
+            const inputElement = document.querySelector(".js-input");
+            
+            const inputValue = inputElement.value;
+            
+
+            todoArray.push(inputValue);
+            
+            console.clear();
+            console.log(todoArray);
+
+            inputElement.value = "";
+        }
+    </script>
+</body>
+</html>
