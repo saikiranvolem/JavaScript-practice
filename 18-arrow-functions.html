@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arrow Functions</title>
+</head>
+<body>
+    <button onclick="" class="btn">Click</button>
+    <script>
+        const buttonElement = document.body.querySelector(".btn");
+       
+        const event1 = () => {
+            console.log("hello");
+        };
+
+        buttonElement.addEventListener("click", event1);
+
+        buttonElement.removeEventListener("click", event1);
+
+        buttonElement.addEventListener("click", () => {
+            console.log("hello1");
+        });
+        /* function greet() {
+            console.log("hello");
+        };
+
+        const greet2 = (p1, p2) => {
+            return p1 + p2;
+        };
+
+        const value = greet2(10, 20);
+        console.log(value);
+
+        const num = () => 2 + 5;
+
+        console.log(num());
+
+        const obj1 = {
+            fun: () => {
+                console.log("hello");
+            },
+            method(){},
+        };
+        obj1.fun();
+
+        const myArray = [1, 2, 3, 4, 5];
+
+        myArray.forEach ((item) => {
+            console.log(item)
+        });*/
+        
+    </script>
+</body>
+</html>
